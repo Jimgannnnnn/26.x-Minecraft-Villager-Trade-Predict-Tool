@@ -1328,14 +1328,16 @@ WEAPON_AXE_ENCHANTS = {"sharpness", "smite", "bane_of_arthropods", "unbreaking"}
 # Entry content changes in 26.2 (merchant_predicate namespacing, fletcher L5
 # wants swap) do not affect RNG consumption, so pool order is the only
 # difference that matters for prediction.
+# 26.3: no pool order change at all (only cartographer map entry renames), so
+# the "26.2+" option covers 26.2 and every later version keeping this order.
 # ============================================================
 
 GAME_VERSION_26_1 = "26.1"
-GAME_VERSION_26_2 = "26.2"
+GAME_VERSION_26_2 = "26.2+"
 GAME_VERSIONS = (GAME_VERSION_26_1, GAME_VERSION_26_2)
 DEFAULT_GAME_VERSION = GAME_VERSION_26_1
 
-# Full 26.2 pool order for the 4 reordered pools (taken from 26.2.jar tags)
+# Full pool order for the 4 pools reordered in 26.2 (taken from 26.2.jar tags)
 POOL_ORDER_26_2 = {
     "mason": {
         4: [
